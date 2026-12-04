@@ -1,0 +1,8 @@
+git config --global user.email "zhiski0327@gmail.com"
+git config --global user.name "zhiski0327"
+git init
+git add hi.py
+git commit -m "上傳 hi"
+git branch -M main
+git remote add origin https://github.com/zhiski0327/hi.git
+git push -u origin main
